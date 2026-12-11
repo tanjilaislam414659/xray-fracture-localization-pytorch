@@ -1,0 +1,50 @@
+{
+  "config": {
+    "mode": "gray",
+    "smoke": true,
+    "manifest_sha256": "336ce494f941e3a52fbc35c3be512b59d5cc4ccea1434bcdc45476caf09866d5",
+    "size": 256,
+    "batch_size": 16,
+    "seed": 93,
+    "threads": 4,
+    "backbone_lr": 0.0004,
+    "head_lr": 0.0015
+  },
+  "train_images": 48,
+  "val_images": 24,
+  "train_positive_images": 24,
+  "best_validation": {
+    "epoch": 1,
+    "train_loss": 3.7051495711008706,
+    "seconds": 3.0,
+    "ap50": 0.00038450446986446215,
+    "images": 24,
+    "positive_images": 12,
+    "gt_boxes": 14,
+    "threshold": 0.0773562341928482,
+    "precision": 0.0048543689320388345,
+    "recall": 0.07142857142857142,
+    "f1": 0.00909090909090909,
+    "tp": 1,
+    "fp": 205,
+    "fn": 13
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.7051495711008706,
+      "seconds": 3.0,
+      "ap50": 0.00038450446986446215,
+      "images": 24,
+      "positive_images": 12,
+      "gt_boxes": 14,
+      "threshold": 0.0773562341928482,
+      "precision": 0.0048543689320388345,
+      "recall": 0.07142857142857142,
+      "f1": 0.00909090909090909,
+      "tp": 1,
+      "fp": 205,
+      "fn": 13
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "image": "data/raw/FracAtlas/images/Fractured/IMG0002472.jpg",
+  "checkpoint": "runs/gray/best.pt",
+  "image_size": [
+    373,
+    454
+  ],
+  "threshold": 0.4136258661746979,
+  "preprocessing": "gray",
+  "detections": [
+    {
+      "box_xyxy": [
+        180.73576918102444,
+        247.80474150180817,
+        216.7324769519624,
+        300.35538351535797
+      ],
+      "score": 0.7304712533950806
+    }
+  ]
+}

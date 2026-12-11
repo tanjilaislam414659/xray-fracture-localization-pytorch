@@ -1,0 +1,110 @@
+{
+  "selection": "Best validation AP50 across epochs and preprocessing. The score threshold maximizes validation F1.",
+  "validation_runs": [
+    {
+      "checkpoint": "runs/gray/best.pt",
+      "mode": "gray",
+      "epochs_run": 6,
+      "train_images": 2790,
+      "validation": {
+        "epoch": 6,
+        "train_loss": 1.7042796948126384,
+        "seconds": 116.61,
+        "ap50": 0.10430234605003579,
+        "images": 598,
+        "positive_images": 103,
+        "gt_boxes": 128,
+        "threshold": 0.4136258661746979,
+        "precision": 0.18435754189944134,
+        "recall": 0.2578125,
+        "f1": 0.21498371335504887,
+        "tp": 33,
+        "fp": 146,
+        "fn": 95
+      }
+    },
+    {
+      "checkpoint": "runs/clahe/best.pt",
+      "mode": "clahe",
+      "epochs_run": 6,
+      "train_images": 2790,
+      "validation": {
+        "epoch": 6,
+        "train_loss": 1.7375157924209321,
+        "seconds": 118.08,
+        "ap50": 0.08473618257417286,
+        "images": 598,
+        "positive_images": 103,
+        "gt_boxes": 128,
+        "threshold": 0.41444283723831177,
+        "precision": 0.1925925925925926,
+        "recall": 0.203125,
+        "f1": 0.19771863117870722,
+        "tp": 26,
+        "fp": 109,
+        "fn": 102
+      }
+    }
+  ],
+  "selected_mode": "gray",
+  "selected_checkpoint": "runs/gray/best.pt",
+  "test": {
+    "ap50": 0.07201478930546389,
+    "images": 597,
+    "positive_images": 102,
+    "gt_boxes": 126,
+    "threshold": 0.4136258661746979,
+    "precision": 0.16847826086956522,
+    "recall": 0.24603174603174602,
+    "f1": 0.2,
+    "tp": 31,
+    "fp": 153,
+    "fn": 95
+  },
+  "examples": [
+    {
+      "image_id": "IMG0002472.jpg",
+      "image": "data/raw/FracAtlas/images/Fractured/IMG0002472.jpg",
+      "case": "Matched fracture",
+      "ground_truth_boxes": 1,
+      "predicted_boxes": 1,
+      "highest_retained_score": 0.7304714918136597,
+      "missed_box_index": null,
+      "best_retained_iou_for_miss": null
+    },
+    {
+      "image_id": "IMG0000092.jpg",
+      "image": "data/raw/FracAtlas/images/Fractured/IMG0000092.jpg",
+      "case": "Miss without a box",
+      "ground_truth_boxes": 1,
+      "predicted_boxes": 0,
+      "highest_retained_score": null,
+      "missed_box_index": 0,
+      "best_retained_iou_for_miss": null
+    },
+    {
+      "image_id": "IMG0001236.jpg",
+      "image": "data/raw/FracAtlas/images/Fractured/IMG0001236.jpg",
+      "case": "Localization miss",
+      "ground_truth_boxes": 2,
+      "predicted_boxes": 2,
+      "highest_retained_score": 0.6737003922462463,
+      "missed_box_index": 0,
+      "best_retained_iou_for_miss": 0.3552907128822546
+    },
+    {
+      "image_id": "IMG0002948.jpg",
+      "image": "data/raw/FracAtlas/images/Non_fractured/IMG0002948.jpg",
+      "case": "False positive on a negative",
+      "ground_truth_boxes": 0,
+      "predicted_boxes": 4,
+      "highest_retained_score": 0.7994150519371033,
+      "missed_box_index": null,
+      "best_retained_iou_for_miss": null
+    }
+  ],
+  "demo": {
+    "checkpoint": "runs/gray/best.pt",
+    "image": "data/raw/FracAtlas/images/Fractured/IMG0002472.jpg"
+  }
+}

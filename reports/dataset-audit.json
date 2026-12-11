@@ -1,0 +1,824 @@
+{
+  "source": {
+    "version": 7,
+    "doi": "10.6084/m9.figshare.22363012.v7",
+    "file_id": 65518038,
+    "archive_md5": "fe9da2c7c285915ebee69dfdab8fd396"
+  },
+  "metadata_columns": [
+    "image_id",
+    "hand",
+    "leg",
+    "hip",
+    "shoulder",
+    "mixed",
+    "hardware",
+    "multiscan",
+    "fractured",
+    "fracture_count",
+    "frontal",
+    "lateral",
+    "oblique"
+  ],
+  "metadata_rows": 4083,
+  "metadata_fracture_labels": {
+    "0": 3364,
+    "1": 719
+  },
+  "coco_images": 719,
+  "coco_boxes": 924,
+  "image_files": 4085,
+  "images_per_folder": {
+    "Fractured": 719,
+    "Non_fractured": 3366
+  },
+  "patient_identifier_columns": [],
+  "usable_images_with_patient_identifier": 0,
+  "issues_by_type": {
+    "duplicate_annotation_conflict": 36,
+    "coco_dimensions_mismatch": 1,
+    "multiple_image_paths": 4,
+    "unreadable_image": 59
+  },
+  "issues_by_image": {
+    "IMG0000261.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0001763.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002298.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002299.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002300.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002379.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002615.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002628.jpg": [
+      "coco_dimensions_mismatch"
+    ],
+    "IMG0002745.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002750.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002790.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002847.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002849.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002886.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002905.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002946.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0002998.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0003020.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0003034.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0003375.jpg": [
+      "multiple_image_paths"
+    ],
+    "IMG0003376.jpg": [
+      "multiple_image_paths"
+    ],
+    "IMG0004028.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004029.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004036.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004042.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004043.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004044.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004070.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004073.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004076.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004079.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004084.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004092.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004098.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004100.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004109.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004114.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004116.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004119.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004120.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004121.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004122.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004123.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004129.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004130.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004134.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004142.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004143.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004145.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004148.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004149.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004151.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004154.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004155.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004159.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004169.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004170.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004173.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004174.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004177.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004189.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004194.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004207.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004208.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004226.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004227.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004228.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004233.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004243.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004251.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004252.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004255.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004256.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004258.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004259.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004263.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004267.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004273.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004275.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004278.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004279.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004280.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004285.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004286.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004288.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004290.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004291.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004297.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004298.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004304.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004308.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004314.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004320.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004341.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004347.jpg": [
+      "unreadable_image"
+    ],
+    "IMG0004374.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004375.jpg": [
+      "duplicate_annotation_conflict"
+    ],
+    "IMG0004376.jpg": [
+      "duplicate_annotation_conflict"
+    ]
+  },
+  "excluded_metadata_ids": 98,
+  "exact_file_duplicate_groups": [
+    [
+      "images/Fractured/IMG0000261.jpg",
+      "images/Fractured/IMG0002299.jpg",
+      "images/Fractured/IMG0002300.jpg"
+    ],
+    [
+      "images/Fractured/IMG0001763.jpg",
+      "images/Fractured/IMG0002615.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002298.jpg",
+      "images/Fractured/IMG0002379.jpg"
+    ],
+    [
+      "images/Fractured/IMG0003375.jpg",
+      "images/Non_fractured/IMG0003375.jpg"
+    ],
+    [
+      "images/Fractured/IMG0003376.jpg",
+      "images/Non_fractured/IMG0003376.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000000.jpg",
+      "images/Non_fractured/IMG0002292.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000001.jpg",
+      "images/Non_fractured/IMG0002295.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000002.jpg",
+      "images/Non_fractured/IMG0002296.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000003.jpg",
+      "images/Non_fractured/IMG0000005.jpg",
+      "images/Non_fractured/IMG0002291.jpg",
+      "images/Non_fractured/IMG0002293.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000004.jpg",
+      "images/Non_fractured/IMG0002297.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000006.jpg",
+      "images/Non_fractured/IMG0002294.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0004308.jpg",
+      "images/Non_fractured/IMG0004347.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0004310.jpg",
+      "images/Non_fractured/IMG0004346.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0004314.jpg",
+      "images/Non_fractured/IMG0004341.jpg"
+    ]
+  ],
+  "exact_gray_pixel_duplicate_groups": [
+    [
+      "images/Fractured/IMG0000261.jpg",
+      "images/Fractured/IMG0002299.jpg",
+      "images/Fractured/IMG0002300.jpg"
+    ],
+    [
+      "images/Fractured/IMG0001763.jpg",
+      "images/Fractured/IMG0002615.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002298.jpg",
+      "images/Fractured/IMG0002379.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002745.jpg",
+      "images/Fractured/IMG0004116.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002750.jpg",
+      "images/Fractured/IMG0004114.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002790.jpg",
+      "images/Fractured/IMG0004151.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002847.jpg",
+      "images/Fractured/IMG0004208.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002849.jpg",
+      "images/Fractured/IMG0004207.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002886.jpg",
+      "images/Non_fractured/IMG0004243.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002905.jpg",
+      "images/Fractured/IMG0004233.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002946.jpg",
+      "images/Fractured/IMG0004267.jpg"
+    ],
+    [
+      "images/Fractured/IMG0002998.jpg",
+      "images/Non_fractured/IMG0004280.jpg"
+    ],
+    [
+      "images/Fractured/IMG0003020.jpg",
+      "images/Fractured/IMG0004320.jpg"
+    ],
+    [
+      "images/Fractured/IMG0003034.jpg",
+      "images/Non_fractured/IMG0004314.jpg",
+      "images/Non_fractured/IMG0004341.jpg"
+    ],
+    [
+      "images/Fractured/IMG0003375.jpg",
+      "images/Non_fractured/IMG0003375.jpg"
+    ],
+    [
+      "images/Fractured/IMG0003376.jpg",
+      "images/Non_fractured/IMG0003376.jpg"
+    ],
+    [
+      "images/Fractured/IMG0004042.jpg",
+      "images/Fractured/IMG0004375.jpg"
+    ],
+    [
+      "images/Fractured/IMG0004043.jpg",
+      "images/Fractured/IMG0004376.jpg"
+    ],
+    [
+      "images/Fractured/IMG0004044.jpg",
+      "images/Fractured/IMG0004374.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000000.jpg",
+      "images/Non_fractured/IMG0002292.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000001.jpg",
+      "images/Non_fractured/IMG0002295.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000002.jpg",
+      "images/Non_fractured/IMG0002296.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000003.jpg",
+      "images/Non_fractured/IMG0000005.jpg",
+      "images/Non_fractured/IMG0002291.jpg",
+      "images/Non_fractured/IMG0002293.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000004.jpg",
+      "images/Non_fractured/IMG0002297.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0000006.jpg",
+      "images/Non_fractured/IMG0002294.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002626.jpg",
+      "images/Non_fractured/IMG0004081.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002640.jpg",
+      "images/Non_fractured/IMG0004075.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002659.jpg",
+      "images/Non_fractured/IMG0004065.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002662.jpg",
+      "images/Non_fractured/IMG0004062.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002667.jpg",
+      "images/Non_fractured/IMG0004060.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002669.jpg",
+      "images/Non_fractured/IMG0004059.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002676.jpg",
+      "images/Non_fractured/IMG0004108.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002680.jpg",
+      "images/Non_fractured/IMG0004107.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002682.jpg",
+      "images/Non_fractured/IMG0004105.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002683.jpg",
+      "images/Non_fractured/IMG0004106.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002693.jpg",
+      "images/Non_fractured/IMG0004097.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002694.jpg",
+      "images/Non_fractured/IMG0004096.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002696.jpg",
+      "images/Non_fractured/IMG0004094.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002709.jpg",
+      "images/Non_fractured/IMG0004087.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002741.jpg",
+      "images/Non_fractured/IMG0004118.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002752.jpg",
+      "images/Non_fractured/IMG0004112.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002762.jpg",
+      "images/Non_fractured/IMG0004172.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002767.jpg",
+      "images/Non_fractured/IMG0004168.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002770.jpg",
+      "images/Non_fractured/IMG0004167.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002773.jpg",
+      "images/Non_fractured/IMG0004164.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002777.jpg",
+      "images/Non_fractured/IMG0004161.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002779.jpg",
+      "images/Non_fractured/IMG0004160.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002796.jpg",
+      "images/Non_fractured/IMG0004146.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002808.jpg",
+      "images/Non_fractured/IMG0004138.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002816.jpg",
+      "images/Non_fractured/IMG0004185.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002822.jpg",
+      "images/Non_fractured/IMG0004182.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002825.jpg",
+      "images/Non_fractured/IMG0004179.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002828.jpg",
+      "images/Non_fractured/IMG0004178.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002830.jpg",
+      "images/Non_fractured/IMG0004176.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002836.jpg",
+      "images/Non_fractured/IMG0004214.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002858.jpg",
+      "images/Non_fractured/IMG0004201.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002866.jpg",
+      "images/Non_fractured/IMG0004195.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002868.jpg",
+      "images/Non_fractured/IMG0004193.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002875.jpg",
+      "images/Non_fractured/IMG0004188.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002882.jpg",
+      "images/Non_fractured/IMG0004245.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002883.jpg",
+      "images/Non_fractured/IMG0004244.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002890.jpg",
+      "images/Non_fractured/IMG0004241.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002897.jpg",
+      "images/Non_fractured/IMG0004236.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002919.jpg",
+      "images/Non_fractured/IMG0004225.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002922.jpg",
+      "images/Non_fractured/IMG0004223.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002940.jpg",
+      "images/Non_fractured/IMG0004270.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002947.jpg",
+      "images/Non_fractured/IMG0004264.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002948.jpg",
+      "images/Non_fractured/IMG0004265.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002956.jpg",
+      "images/Non_fractured/IMG0004260.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002988.jpg",
+      "images/Non_fractured/IMG0004287.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0002994.jpg",
+      "images/Non_fractured/IMG0004284.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0003002.jpg",
+      "images/Non_fractured/IMG0004277.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0003012.jpg",
+      "images/Non_fractured/IMG0004274.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0003016.jpg",
+      "images/Non_fractured/IMG0004294.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0003040.jpg",
+      "images/Non_fractured/IMG0004310.jpg",
+      "images/Non_fractured/IMG0004346.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0003045.jpg",
+      "images/Non_fractured/IMG0004307.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0003052.jpg",
+      "images/Non_fractured/IMG0004302.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0003060.jpg",
+      "images/Non_fractured/IMG0004299.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0003063.jpg",
+      "images/Non_fractured/IMG0004295.jpg"
+    ],
+    [
+      "images/Non_fractured/IMG0003064.jpg",
+      "images/Non_fractured/IMG0004296.jpg"
+    ]
+  ],
+  "duplicate_groups_with_binary_label_conflicts": [
+    [
+      "IMG0002886.jpg",
+      "IMG0004243.jpg"
+    ],
+    [
+      "IMG0002998.jpg",
+      "IMG0004280.jpg"
+    ],
+    [
+      "IMG0003034.jpg",
+      "IMG0004314.jpg",
+      "IMG0004341.jpg"
+    ]
+  ],
+  "duplicate_groups_with_positive_box_conflicts": [
+    [
+      "IMG0000261.jpg",
+      "IMG0002299.jpg",
+      "IMG0002300.jpg"
+    ],
+    [
+      "IMG0001763.jpg",
+      "IMG0002615.jpg"
+    ],
+    [
+      "IMG0002298.jpg",
+      "IMG0002379.jpg"
+    ],
+    [
+      "IMG0002745.jpg",
+      "IMG0004116.jpg"
+    ],
+    [
+      "IMG0002750.jpg",
+      "IMG0004114.jpg"
+    ],
+    [
+      "IMG0002790.jpg",
+      "IMG0004151.jpg"
+    ],
+    [
+      "IMG0002847.jpg",
+      "IMG0004208.jpg"
+    ],
+    [
+      "IMG0002849.jpg",
+      "IMG0004207.jpg"
+    ],
+    [
+      "IMG0002905.jpg",
+      "IMG0004233.jpg"
+    ],
+    [
+      "IMG0002946.jpg",
+      "IMG0004267.jpg"
+    ],
+    [
+      "IMG0003020.jpg",
+      "IMG0004320.jpg"
+    ],
+    [
+      "IMG0004042.jpg",
+      "IMG0004375.jpg"
+    ],
+    [
+      "IMG0004043.jpg",
+      "IMG0004376.jpg"
+    ],
+    [
+      "IMG0004044.jpg",
+      "IMG0004374.jpg"
+    ]
+  ],
+  "verified_negative_definition": "CSV fractured=0 and fracture_count=0, Non_fractured folder, and zero COCO boxes",
+  "seed": 71,
+  "splits": {
+    "train": {
+      "images": 2790,
+      "fractured": 479,
+      "verified_negatives": 2311,
+      "boxes": 625
+    },
+    "val": {
+      "images": 598,
+      "fractured": 103,
+      "verified_negatives": 495,
+      "boxes": 128
+    },
+    "test": {
+      "images": 597,
+      "fractured": 102,
+      "verified_negatives": 495,
+      "boxes": 126
+    }
+  }
+}
